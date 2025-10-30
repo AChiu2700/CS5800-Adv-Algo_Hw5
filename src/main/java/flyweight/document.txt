@@ -1,25 +1,16 @@
-F,Arial,Red,12
-l,Arial,Red,12
-y,Arial,Red,12
-w,Arial,Red,12
+H,Arial,Red,12
 e,Arial,Red,12
-i,Calibri,Blue,14
-g,Calibri,Blue,14
-h,Calibri,Blue,14
-t,Calibri,Blue,14
- ,Calibri,Blue,14
-P,Verdana,Black,16
-a,Verdana,Black,16
-t,Verdana,Black,16
-t,Verdana,Black,16
-e,Verdana,Black,16
-r,Times New Roman,Blue,14
-n,Times New Roman,Blue,14
- ,Times New Roman,Blue,14
-E,Times New Roman,Blue,14
-x,Times New Roman,Blue,14
-a,Times New Roman,Blue,14
-m,Times New Roman,Blue,14
-p,Times New Roman,Blue,14
-l,Times New Roman,Blue,14
-e,Times New Roman,Blue,14
+l,Arial,Red,12
+l,Arial,Red,12
+o,Arial,Red,12
+W,Calibri,Blue,14
+o,Calibri,Blue,14
+r,Calibri,Blue,14
+l,Calibri,Blue,14
+d,Calibri,Blue,14
+C,Verdana,Black,16
+S,Verdana,Black,16
+5,Verdana,Black,16
+8,Verdana,Black,16
+0,Verdana,Black,16
+0,Times New Roman,Blue,14

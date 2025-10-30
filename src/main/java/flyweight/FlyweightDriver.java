@@ -9,7 +9,7 @@ public class FlyweightDriver {
         CharacterProperty prop3 = CharacterPropertyFactory.getCharacterProperty("Verdana", "Black", 16);
         CharacterProperty prop4 = CharacterPropertyFactory.getCharacterProperty("Times New Roman", "Blue", 14);
 
-        String text = "Flyweight Pattern Example";
+        String text = "HelloWorldCS5800";
 
         for (int i = 0; i< text.length(); i++) {
             if ( i< 5) {
